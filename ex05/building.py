@@ -1,5 +1,6 @@
 import sys
 
+
 def arg_count(text: str) -> dict:
     """Count upper, lower, punctuation, space and digit characters."""
 
@@ -52,6 +53,7 @@ def main():
         print()
     except Exception as e:
         print(f"Error: {e}")
+
 
 if __name__ == "__main__":
     main()
