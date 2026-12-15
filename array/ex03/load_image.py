@@ -3,6 +3,7 @@ import numpy as np
 
 
 def ft_load(path: str) -> np.ndarray:
+    """Load a JPG/JPEG image, print its shape and return it as RGB array."""
     """this is a function to load an image given"""
 
     try:

@@ -5,6 +5,7 @@ import matplotlib.pyplot as plt
 
 
 def main():
+    """Load the image, zoom on a 400x400 grey area, print and show it."""
     try:
         image = ft_load("animal.jpeg")
         if image is None:

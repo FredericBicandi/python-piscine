@@ -1,6 +1,7 @@
 def give_bmi(
         height: list[int | float],
         weight: list[int | float]) -> list[int | float]:
+    """Return the BMI (weight / height**2) for each height/weight pair."""
     bmi = []
     if len(height) != len(weight):
         raise ValueError("lists must be the same size")
@@ -14,4 +15,5 @@ def give_bmi(
 
 
 def apply_limit(bmi: list[int | float], limit: int) -> list[bool]:
+    """Return True for each BMI strictly above limit, else False."""
     return [b > limit for b in bmi]

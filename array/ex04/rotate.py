@@ -5,6 +5,7 @@ import matplotlib.pyplot as plt
 
 
 def transpose(arr: list) -> list:
+    """Return the transpose of a 2D list (rows become columns)."""
     new = []
     for i in range(len(arr[0])):
         row = []
@@ -15,6 +16,7 @@ def transpose(arr: list) -> list:
 
 
 def main():
+    """Load the image, cut a 400x400 grey square, transpose and show it."""
     try:
         image = ft_load("animal.jpeg")
         if image is None:
