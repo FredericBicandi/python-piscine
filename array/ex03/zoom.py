@@ -1,27 +1,24 @@
+from load_image import ft_load
 from PIL import Image
 import numpy as np
 import matplotlib.pyplot as plt
-from load_image import ft_load
 
 
 def main():
     try:
-        arr = ft_load("animal.jpeg")
-        if arr is None:
+        image = ft_load("animal.jpeg")
+        if image is None:
             return
-        print(arr)
+        print(image)
 
-        zoomed = arr[100:500, 450:850]
-        gray = np.array(Image.fromarray(zoomed).convert("L"))
-        gray = gray[:, :, np.newaxis]
-
-        print(f"New shape after slicing: {gray.shape}")
-        print(gray)
-
-        plt.imshow(gray, cmap="gray")
+        new = image[100:500, 450:850]
+        new = np.array(Image.fromarray(new).convert("L"))
+        print(f"New shape after slicing: {new.shape}")
+        print(new)
+        plt.imshow(new, cmap="gray")
         plt.show()
     except Exception as e:
-        print(f"Error: {e}")
+        print(f"error loading file image {e}")
 
 
 if __name__ == "__main__":

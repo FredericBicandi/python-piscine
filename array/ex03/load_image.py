@@ -3,6 +3,8 @@ import numpy as np
 
 
 def ft_load(path: str) -> np.ndarray:
+    """this is a function to load an image given"""
+
     try:
         img = Image.open(path)
         if img.format != "JPEG":
