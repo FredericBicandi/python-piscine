@@ -1,7 +1,7 @@
 import io
 import unittest
 from contextlib import redirect_stdout
-from helpers import load
+from starting.tests.helpers import load
 
 load("ex02")
 from find_ft_type import all_thing_is_obj  # noqa: E402

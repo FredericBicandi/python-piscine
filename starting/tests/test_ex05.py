@@ -1,8 +1,8 @@
 import unittest
-from helpers import run, load
+from starting.tests.helpers import run, load
 
 load("ex05")
-from building import arg_count  # noqa: E402
+from starting.ex05.building import arg_count  # noqa: E402
 
 S = "ex05/building.py"
 MANY = "AssertionError: more than one argument is provided\n"

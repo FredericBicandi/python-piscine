@@ -1,5 +1,5 @@
 import sys
-from ft_filter import ft_filter
+from starting.ex06.ft_filter import ft_filter
 
 
 def main():

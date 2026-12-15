@@ -1,7 +1,7 @@
 import io
 import unittest
 from contextlib import redirect_stdout
-from helpers import load
+from starting.tests.helpers import load
 
 load("ex03")
 from NULL_not_found import NULL_not_found  # noqa: E402
